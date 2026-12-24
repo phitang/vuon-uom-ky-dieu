@@ -27,8 +27,8 @@ const Quiz := preload("res://scripts/quiz.gd")
 const Defense := preload("res://scripts/defense.gd")
 const MINI_GAMES := ["res://scripts/flower_match.gd", "res://scripts/caro.gd", "res://scripts/toeic.gd"]
 var insects: Control       # lớp côn trùng hỏi đáp bay trong nhà kính
-var defense: Control       # mini game Phòng thủ khu vườn (ô cửa sổ thứ nhất)
-var mini_games: Array = []  # Ghép hoa, Cờ caro, TOEIC 600 (ô cửa sổ 2, 3, 4)
+var defense: Control       # mini game Phòng thủ khu vườn (biểu tượng thứ nhất)
+var mini_games: Array = []  # Ghép hoa, Cờ caro, TOEIC 600 (biểu tượng 2, 3, 4)
 var tool_busy := false      # đang chạy hoạt ảnh xúc đất / cắt kéo
 const FONT_BOLD := preload("res://fonts/Lora-700.ttf")
 const FONT_MEDIUM := preload("res://fonts/Lora-500.ttf")
@@ -1198,7 +1198,7 @@ func _close_mini(g: Control) -> void:
 func _close_defense() -> void:
 	defense.visible = false
 	_refresh_all()
-	_status("Đã về vườn. Côn trùng sẽ chờ bạn ở ô cửa sổ Phòng thủ.")
+	_status("Đã về vườn. Côn trùng sẽ chờ bạn ở biểu tượng Phòng thủ.")
 
 
 func _close_nursery() -> void:
@@ -1461,15 +1461,15 @@ func _open_help() -> void:
 		"• Trong Shop cây: khách vào xem các cây, ai ra đứng ở quầy thì trò chuyện mua cây; chọn cách trả lời khéo để khách mua.\n" +
 		"  Chạm vào cây trên bục để chỉnh giá. Bấm Về vườn: cây chưa bán trở lại chậu cũ.\n" +
 		"• Cây ra hoa lần đầu được ghi vào Sổ tay. Tìm đủ các giống hiếm và huyền thoại!\n" +
-		"• Chạm ô cửa sổ \"Phòng thủ\" trên tường nhà kính để chơi mini game: đặt chậu hoa chặn côn trùng bò theo đường đất.\n" +
+		"• Chạm biểu tượng \"Phòng thủ\" trên tường nhà kính để chơi mini game: đặt chậu hoa chặn côn trùng bò theo đường đất.\n" +
 		"  Diệt côn trùng được đồng bạc (chỉ dùng trong mini game) để mua và nâng cấp cây. Cứ 3 vòng có 1 boss: diệt boss được 1 túi phân bón cho vườn.\n" +
 		"  Ban đầu chỉ có Hoa sao; Xương rồng mở ở 6 boss, Hoa sen 10 boss, Hoa hồng 12 boss. Boss ốc sên (vòng 44, 55... 99) cho 3 túi phân bón, diệt lần đầu mở Tulip.\n" +
 		"  Côn trùng phòng thủ: bọ cánh cam (mở ở 3 boss) đi ngược đường chặn địch, nâng cấp bằng bạc để tăng máu;\n" +
 		"  chuồn chuồn (mở ở 8 boss) bay bắn gai, chặn được ong bắp cày chúa (bị đốt 3 lần thì biến mất), nâng cấp bằng tinh dầu để bay chậm lại.\n" +
 		"  Nâng cấp cây từ bậc Quý cần tinh dầu của Hoa hồng.\n" +
-		"• Ô cửa sổ \"Ghép hoa\": đổi chỗ hoa để ghép 3 bông trở lên; cứ thắng 4 vòng được 1 hạt giống, vòng càng cao hạt càng hiếm.\n" +
-		"• Ô cửa sổ \"Cờ caro\": xếp 5 quân liền hàng trước máy; thắng được 1 hạt giống Thường.\n" +
-		"• Ô cửa sổ \"TOEIC 600\": chọn nghĩa đúng của từng từ theo thứ tự 600 từ TOEIC; sai là học lại từ đầu.\n" +
+		"• Biểu tượng \"Ghép hoa\": đổi chỗ hoa để ghép 3 bông trở lên; cứ thắng 4 vòng được 1 hạt giống, vòng càng cao hạt càng hiếm.\n" +
+		"• Biểu tượng \"Cờ caro\": xếp 5 quân liền hàng trước máy; thắng được 1 hạt giống Thường.\n" +
+		"• Biểu tượng \"TOEIC 600\": chọn nghĩa đúng của từng từ theo thứ tự 600 từ TOEIC; sai là học lại từ đầu.\n" +
 		"  Mốc 100 từ: hạt Thường · 200: hạt Hiếm · 300: 2 hạt Hiếm · 400: hạt Quý · 500: hạt Huyền thoại · 600: 3 hạt Huyền thoại chưa có trong Sổ tay.", 21))
 	box.add_child(_button("Đóng", _close_popup, PRIMARY))
 

@@ -1,5 +1,5 @@
 extends "res://scripts/minigame_screen.gd"
-## Mini game "Cờ caro" (ô cửa sổ thứ 3): bàn 15 x 15, ai có 5 quân liền hàng trước là thắng.
+## Mini game "Cờ caro" (biểu tượng thứ 3): bàn 15 x 15, ai có 5 quân liền hàng trước là thắng.
 ## Bạn cầm cỏ ba lá, máy cầm bọ rùa. Thắng máy được 1 hạt giống Thường.
 
 const N := 15

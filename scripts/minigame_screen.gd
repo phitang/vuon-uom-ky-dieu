@@ -1,5 +1,5 @@
 extends Control
-## Khung chung cho các mini game mở từ ô cửa sổ nhà kính (Ghép hoa, Cờ caro, TOEIC 600):
+## Khung chung cho các mini game mở từ biểu tượng trên tường nhà kính (Ghép hoa, Cờ caro, TOEIC 600):
 ## nền, thanh trên có nút Về vườn và tiêu đề, dòng thông báo nổi, bảng thông báo ở giữa.
 ## Game con ghi đè _build_game() và _on_open().
 

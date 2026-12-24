@@ -1,5 +1,5 @@
 extends "res://scripts/minigame_screen.gd"
-## Mini game "TOEIC 600" (ô cửa sổ thứ 4): lần lượt từng từ trong 600 từ TOEIC theo thứ tự sách,
+## Mini game "TOEIC 600" (biểu tượng thứ 4): lần lượt từng từ trong 600 từ TOEIC theo thứ tự sách,
 ## chọn nghĩa đúng trong 4 đáp án. Sai một từ là phải học lại từ từ đầu tiên.
 ## Mỗi mốc 100 từ liên tiếp được thưởng hạt giống:
 ##   100: 1 hạt Thường · 200: 1 hạt Hiếm · 300: 2 hạt Hiếm · 400: 1 hạt Quý

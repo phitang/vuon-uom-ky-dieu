@@ -1,5 +1,5 @@
 extends "res://scripts/minigame_screen.gd"
-## Mini game "Ghép hoa" (ô cửa sổ thứ 2): giống Candy Crush nhưng là hoa.
+## Mini game "Ghép hoa" (biểu tượng thứ 2): giống Candy Crush nhưng là hoa.
 ## Đổi chỗ hai bông cạnh nhau để có hàng 3 bông cùng loại trở lên.
 ## - Ghép 4: tạo bông "gió" quét cả hàng (hoặc cả cột).
 ## - Ghép 5: tạo "bông cầu vồng", đổi với bông nào thì xóa hết loại đó.

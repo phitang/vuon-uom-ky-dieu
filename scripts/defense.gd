@@ -1,5 +1,5 @@
 extends Control
-## Mini game "Phòng thủ khu vườn" (mở bằng ô cửa sổ thứ nhất trong nhà kính).
+## Mini game "Phòng thủ khu vườn" (mở bằng biểu tượng thứ nhất trên tường nhà kính).
 ## Côn trùng có hại bò theo đường đất; người chơi đặt chậu hoa phòng thủ trên cỏ.
 ## - Tiền trong game là đồng bạc (riêng, không phải xu ngoài vườn).
 ## - 99 vòng, cứ 2 vòng thường thì vòng thứ 3 có boss. Boss ốc sên đến ở vòng 44, 55, 66, 77, 88, 99.
